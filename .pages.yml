@@ -151,7 +151,26 @@ content:
           values: [Novel, Poetry, Essays, Non-fiction, Memoir, Short stories, Classic]
       - { name: verdict, label: "Your verdict in one line (shown big)", type: string }
       - { name: body, label: Your review, type: rich-text }
-
+  - name: guides
+    label: My Guide to Life
+    type: collection
+    path: _guides
+    filename: "{primary}.md"
+    view:
+      fields: [title, date, language]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - name: language
+        label: Language
+        type: select
+        default: English
+        options:
+          values: [English, Arabic]
+      - { name: topic, label: Topic (small label), type: string }
+      - { name: excerpt, label: Short summary, type: text }
+      - { name: cover, label: Cover picture (optional), type: image }
+      - { name: body, label: Content (you can insert images between paragraphs), type: rich-text }
   - name: home
     label: Site texts, titles & pictures
     type: file
