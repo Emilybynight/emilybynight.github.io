@@ -19,6 +19,9 @@ collections:
   books:
     output: true
     permalink: /books/:name/
+  guides:
+    output: true
+    permalink: /guides/:name/
 defaults:
   - scope: { type: poems }
     values: { layout: piece, kind: poem }
@@ -32,3 +35,5 @@ defaults:
     values: { layout: review, kind: review }
   - scope: { type: books }
     values: { layout: review, kind: review }
+  - scope: { type: guides }
+    values: { layout: piece, kind: guide }
